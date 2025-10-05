@@ -1,1 +1,2 @@
 # tiktactoe
+Author Rizwan Ali
